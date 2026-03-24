@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hi, I’m Neha! I’m a non-IT professional participating in the Gen AI Academy APAC 2026. I'm learning to build AI Agents using Google Cloud. 👋
 
 <!--
 **01-neha/01-neha** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
